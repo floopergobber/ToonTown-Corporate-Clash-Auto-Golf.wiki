@@ -1,4 +1,3 @@
-# INSTRUCTIONS
 For the program to run properly, follow the list below.
 
 1. Download the Auto Golfer ZIP file and open the archive/extract the files. (you can use whatever program you have to extract zip folders, ie. 7zip, winRAR, etc..) 
