@@ -3,6 +3,7 @@ For the program to run properly, follow the list below.
 1. Download the Auto Golfer ZIP file and open the archive/extract the files. (you can use whatever program you have to extract zip folders, ie. 7zip, winRAR, etc..) 
  
 ![InkedStep0](https://user-images.githubusercontent.com/111534019/187006083-8c900b02-7442-4504-b078-4f968ee86548.jpg)
+
 ![Step1](https://user-images.githubusercontent.com/111534019/187006098-b084693e-db0d-4530-b567-1390e6f75705.jpg)
 
 
